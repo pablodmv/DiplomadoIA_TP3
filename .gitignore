@@ -1,0 +1,15 @@
+# Credenciales
+.env
+
+# Datos crudos (el CSV de train pesa 238 MB y supera el límite de GitHub)
+data/raw/*.csv
+data/raw/*.zip
+
+# Datos procesados (se regeneran con el notebook 03)
+data/processed/*.joblib
+
+# Backups y archivos del sistema
+*.bak.ipynb
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

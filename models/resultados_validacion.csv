@@ -1,0 +1,5 @@
+modelo,acc_train,acc_val,f1_val,diferencia train - val
+NB baseline (200 palabras),0.7173,0.718,0.7176,-0.0007
+NB optimizado,0.8227,0.7854,0.7854,0.0373
+LR baseline (200 palabras),0.7245,0.7242,0.7242,0.0003
+LR optimizado,0.8377,0.8033,0.8033,0.0344
